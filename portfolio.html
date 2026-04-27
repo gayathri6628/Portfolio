@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gowrisetti Gayathri | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+    html{scroll-behavior:smooth}
+    body{background:#05030d;color:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .container{width:90%;max-width:1280px;margin:auto}
+
+    nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;position:sticky;top:0;background:rgba(5,3,13,.85);backdrop-filter:blur(10px);z-index:100}
+    .logo{font-size:22px;font-weight:800}.logo span{color:#7b61ff}
+    .nav-links{display:flex;gap:28px;list-style:none}
+    .nav-links a{color:#cfcfcf;font-size:14px}
+    .nav-links a:hover{color:#8f78ff}
+    .talk-btn{background:#7b61ff;padding:12px 24px;border-radius:30px;font-weight:600;box-shadow:0 0 40px rgba(123,97,255,.4)}
+
+    section{padding:90px 0}
+    .section-tag{font-size:12px;color:#8f78ff;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+    .section-title{font-size:44px;font-weight:800;margin-bottom:18px}
+    .section-sub{max-width:780px;color:#a7a7a7;margin-bottom:40px}
+
+    .hero{min-height:90vh;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+    .hero h1{font-size:82px;line-height:1;margin:16px 0}
+    .hero h3{font-size:24px;color:#ddd;margin-bottom:20px}
+    .hero p{color:#aaa;max-width:620px;margin-bottom:28px}
+    .btns{display:flex;gap:16px;flex-wrap:wrap}
+    .btn{padding:14px 26px;border-radius:40px;font-weight:600}
+    .primary{background:#7b61ff}
+    .secondary{border:1px solid rgba(255,255,255,.1)}
+    .hero-badge{color:#9f9f9f;margin-bottom:8px}
+    .orb{width:420px;height:420px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:100px;font-weight:800;background:radial-gradient(circle,#6d5cff 0%,#33237a 55%,#090313 100%);box-shadow:0 0 80px rgba(123,97,255,.45)}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.05);border-radius:22px;padding:28px;transition:all .35s ease;cursor:pointer}
+    .card:hover{transform:translateY(-14px) scale(1.01);box-shadow:0 30px 90px rgba(123,97,255,.38), 0 0 80px rgba(123,97,255,.22);border:1px solid rgba(123,97,255,.45);background:rgba(123,97,255,.05)}
+    .card h4{margin-bottom:10px;font-size:18px}
+    .card p{color:#b8b8b8;font-size:15px;line-height:1.7}
+
+    .progress{height:8px;background:#111;border-radius:20px;overflow:hidden;margin:14px 0}
+    .progress span{display:block;height:100%;background:#7b61ff}
+    .tags{display:flex;gap:10px;flex-wrap:wrap}
+    .tags span{background:#111;padding:8px 12px;border-radius:20px;font-size:12px;color:#ddd}
+
+    .project-card{min-height:280px}
+    .timeline .card{margin-bottom:18px}
+    footer{padding:50px 0;border-top:1px solid rgba(255,255,255,.06);color:#aaa}
+
+    @media(max-width:900px){
+      .hero,.grid-2,.grid-3{grid-template-columns:1fr}
+      .hero h1{font-size:54px}
+      .orb{width:280px;height:280px;font-size:70px;margin:auto}
+      .nav-links{display:none}
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <nav>
+    <div class="logo"><span>G</span> Gayathri.</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="talk-btn" href="#contact">Let's Talk</a>
+  </nav>
+
+  <section class="hero" style="min-height:95vh;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;">
+    <div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px;">
+        <div style="padding:10px 18px;border:1px solid rgba(255,255,255,.08);border-radius:30px;background:rgba(255,255,255,.02);font-size:14px;color:#d8d8d8;">🟢 Available for Internships • 2025</div>
+        <div style="padding:10px 18px;border:1px solid rgba(255,255,255,.08);border-radius:30px;background:rgba(255,255,255,.02);font-size:14px;color:#d8d8d8;">🎓 LBRCE • AI & DS • 2026</div>
+      </div>
+
+      <div style="display:inline-block;padding:10px 18px;border:1px solid rgba(255,255,255,.08);border-radius:30px;background:rgba(255,255,255,.02);font-size:14px;color:#d8d8d8;margin-bottom:30px;">📍 Andhra Pradesh, India</div>
+
+      <p style="font-size:18px;color:#9fa3ff;margin-bottom:10px;">Hi, I'm</p>
+
+      <h1 style="font-size:110px;line-height:.95;font-weight:800;margin-bottom:24px;">Gowrisetti<br>Gayathri.</h1>
+
+      <h3 style="font-size:28px;font-weight:700;margin-bottom:28px;display:flex;align-items:center;gap:14px;">
+        <span style="display:inline-block;width:48px;height:2px;background:#8f78ff;"></span>
+        Machine Learning Engineer
+      </h3>
+
+      <p style="font-size:20px;color:#a9a9a9;max-width:700px;line-height:1.8;margin-bottom:38px;">
+        Building real-world, research-driven AI solutions — from non-invasive medical diagnostics to multilingual speech recognition systems.
+      </p>
+
+      <div class="btns" style="margin-bottom:50px;">
+        <a class="btn primary" href="#" style="padding:18px 34px;font-size:18px;box-shadow:0 0 40px rgba(123,97,255,.35);">⬇ Download Resume</a>
+        <a class="btn secondary" href="#projects" style="padding:18px 34px;font-size:18px;">View Projects →</a>
+        <a class="btn secondary" href="#contact" style="padding:18px 34px;font-size:18px;">✉ Contact</a>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:22px;color:#8d8d8d;">
+        <span>GitHub</span>
+        <span>LinkedIn</span>
+        <span>Email</span>
+        <span style="width:120px;height:1px;background:rgba(255,255,255,.12);"></span>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+
+    <div style="position:relative;display:flex;justify-content:center;align-items:center;">
+      <div style="position:absolute;top:40px;left:0;padding:16px 22px;border-radius:20px;background:rgba(20,20,30,.9);border:1px solid rgba(255,255,255,.06);z-index:2;">
+        <div style="font-size:12px;color:#aaa;">CGPA</div>
+        <div style="font-size:34px;font-weight:800;">8.88 <span style="font-size:22px;">/ 10</span></div>
+      </div>
+
+      <div style="width:500px;height:500px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:120px;font-weight:800;background:radial-gradient(circle,#6d74ff 0%,#4d56d8 45%,#1d1740 100%);box-shadow:0 0 120px rgba(118,98,255,.45), 0 0 180px rgba(255,0,180,.18);">GA</div>
+
+      <div style="position:absolute;bottom:110px;right:10px;padding:18px 24px;border-radius:20px;background:rgba(20,20,30,.92);border:1px solid rgba(255,255,255,.06);z-index:2;">
+        <div style="font-size:12px;color:#aaa;">Research</div>
+        <div style="font-size:28px;font-weight:700;">IJISA • 2025</div>
+      </div>
+
+      <div style="position:absolute;bottom:-80px;left:-20px;width:520px;background:rgba(14,14,22,.95);border:1px solid rgba(255,255,255,.06);border-radius:24px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35);">
+        <div style="padding:14px 20px;border-bottom:1px solid rgba(255,255,255,.05);font-size:14px;color:#999;">› _ blood_group_model.py</div>
+        <div style="padding:24px;font-family:monospace;font-size:18px;line-height:1.8;color:#d8d8d8;">
+          model = Sequential([<br>
+          &nbsp;&nbsp;Conv2D(64, (3,3), activation='relu'),<br>
+          &nbsp;&nbsp;BiLSTM(128, return_sequences=True),<br>
+          &nbsp;&nbsp;Dense(3, activation='softmax')<br>
+          ])<br><br>
+          <span style="color:#57d49a;"># accuracy: 80% → publication: IJISA 2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-tag">// 01 — ABOUT</div>
+    <h2 class="section-title">A Closer look at who I am.</h2>
+
+    <div style="display:grid;grid-template-columns:1.2fr .95fr;gap:40px;align-items:start;">
+      <div>
+        <p style="font-size:20px;line-height:2;color:#c7c7c7;margin-bottom:28px;">
+          I am pursuing B.Tech in Artificial Intelligence and Data Science at Lakireddy Bali Reddy College of Engineering (LBRCE) with a CGPA of 8.88.
+        </p>
+
+        <p style="font-size:20px;line-height:2;color:#c7c7c7;margin-bottom:28px;">
+          I am passionate about solving real-world problems using Machine Learning, Deep Learning, Computer Vision, and Speech Recognition Systems.
+        </p>
+
+        <p style="font-size:20px;line-height:2;color:#c7c7c7;margin-bottom:28px;">
+          I have worked on research-driven projects including Blood Group Detection using Eye Images, Speech Recognition using Deep BiLSTM, Employee Burnout Prediction, and a MERN Stack Social Platform.
+        </p>
+
+        <p style="font-size:20px;line-height:2;color:#c7c7c7;margin-bottom:34px;">
+          I am highly motivated to contribute to innovative technology solutions while continuously improving my technical and problem-solving skills.
+        </p>
+
+        <div class="tags">
+          <span>Problem Solver</span>
+          <span>Research-Driven</span>
+          <span>Team Player</span>
+          <span>Quick Learner</span>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div class="card" style="min-height:200px;">
+          <div style="width:52px;height:52px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px;color:#9f8bff;">🎓</div>
+          <h4>Academic Excellence</h4>
+          <p>B.Tech in AI & DS at LBRCE with a consistent 8.88 CGPA.</p>
+        </div>
+
+        <div class="card" style="min-height:200px;">
+          <div style="width:52px;height:52px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px;color:#9f8bff;">🧠</div>
+          <h4>Research Mindset</h4>
+          <p>Published research in non-invasive medical AI using deep learning.</p>
+        </div>
+
+        <div class="card" style="min-height:220px;border:1px solid rgba(123,97,255,.35);box-shadow:0 0 40px rgba(123,97,255,.08);">
+          <div style="width:52px;height:52px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px;color:#9f8bff;">🚀</div>
+          <h4>Builder at Heart</h4>
+          <p>Shipped end-to-end ML systems and a full-stack MERN platform.</p>
+        </div>
+
+        <div class="card" style="min-height:220px;">
+          <div style="width:52px;height:52px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px;color:#9f8bff;">💻</div>
+          <h4>Full Stack Capable</h4>
+          <p>Comfortable across Python ML stacks and modern web development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-tag">// 02 — SKILLS</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap;">
+      <div>
+        <h2 class="section-title">Tools that power my work.</h2>
+        <p class="section-sub" style="font-size:20px;max-width:760px;line-height:1.8;">
+          A balanced stack across AI/ML research, core programming, and full-stack product engineering — with the mindset to learn whatever the problem demands.
+        </p>
+      </div>
+      <div style="padding:12px 24px;border:1px solid rgba(255,255,255,.08);border-radius:30px;background:rgba(255,255,255,.02);font-size:16px;color:#d8d8d8;">
+        ⚡ Core focus: AI / ML / Deep Learning
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:40px;">
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 30px rgba(123,97,255,.08);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">💻</div>
+            <h4>Programming Languages</h4>
+            <p style="font-size:12px;letter-spacing:2px;">ADVANCED</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">88%</div>
+        </div>
+        <div class="progress"><span style="width:88%"></span></div>
+        <div class="tags"><span>Python</span><span>Java</span><span>C</span></div>
+      </div>
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 30px rgba(123,97,255,.08);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">🧠</div>
+            <h4>AI / Machine Learning</h4>
+            <p style="font-size:12px;letter-spacing:2px;">CORE FOCUS</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">90%</div>
+        </div>
+        <div class="progress"><span style="width:90%"></span></div>
+        <div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>CNN</span><span>BiLSTM</span><span>NLP</span></div>
+      </div>
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 45px rgba(123,97,255,.14);background:rgba(123,97,255,.03);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">🌐</div>
+            <h4>Web Development</h4>
+            <p style="font-size:12px;letter-spacing:2px;">PROFICIENT</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">80%</div>
+        </div>
+        <div class="progress"><span style="width:80%"></span></div>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+      </div>
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 30px rgba(123,97,255,.08);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">🗄️</div>
+            <h4>Databases</h4>
+            <p style="font-size:12px;letter-spacing:2px;">PROFICIENT</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">78%</div>
+        </div>
+        <div class="progress"><span style="width:78%"></span></div>
+        <div class="tags"><span>MySQL</span><span>Oracle</span></div>
+      </div>
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 30px rgba(123,97,255,.08);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">🛠️</div>
+            <h4>Tools & IDEs</h4>
+            <p style="font-size:12px;letter-spacing:2px;">FLUENT</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">85%</div>
+        </div>
+        <div class="progress"><span style="width:85%"></span></div>
+        <div class="tags"><span>VS Code</span><span>Jupyter Notebook</span><span>Eclipse</span><span>Git</span></div>
+      </div>
+
+      <div class="card" style="min-height:230px;box-shadow:0 0 45px rgba(123,97,255,.14);">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+          <div>
+            <div style="width:54px;height:54px;border-radius:16px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;">✨</div>
+            <h4>Soft Skills</h4>
+            <p style="font-size:12px;letter-spacing:2px;">STRENGTH</p>
+          </div>
+          <div style="font-size:32px;font-weight:700;">92%</div>
+        </div>
+        <div class="progress"><span style="width:92%"></span></div>
+        <div class="tags"><span>Communication</span><span>Problem Solving</span><span>Quick Learner</span><span>Time Management</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-tag">// 03 — PROJECTS & CASE STUDIES</div>
+    <h2 class="section-title">Selected work & research.</h2>
+    <p class="section-sub">Real-world problems solved through deep learning, classical ML, and full-stack engineering — shipped end-to-end with measurable outcomes.</p>
+
+    <div style="display:flex;justify-content:flex-end;gap:14px;margin-bottom:28px;flex-wrap:wrap;">
+      <span style="padding:10px 22px;border:1px solid rgba(255,255,255,.12);border-radius:30px;background:rgba(255,255,255,.03)">All</span>
+      <span style="padding:10px 22px;border:1px solid rgba(255,255,255,.08);border-radius:30px;">Featured</span>
+      <span style="padding:10px 22px;border:1px solid rgba(255,255,255,.08);border-radius:30px;">ML</span>
+      <span style="padding:10px 22px;border:1px solid rgba(255,255,255,.08);border-radius:30px;">Web</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="card project-card" style="padding:0;overflow:hidden;border-radius:28px;">
+        <div style="background:linear-gradient(90deg,#24214f,#2f275f);padding:34px;min-height:200px;position:relative;">
+          <div style="font-size:82px;font-weight:800;opacity:.12;line-height:1;">01</div>
+          <div style="position:absolute;top:24px;right:24px;padding:8px 18px;border-radius:30px;background:rgba(0,0,0,.25);font-size:14px;">⭐ Featured</div>
+          <div style="margin-top:18px;display:inline-block;padding:14px 20px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(0,0,0,.18);font-weight:700;">80%<br><span style="font-size:12px;font-weight:400;opacity:.8">ACCURACY</span></div>
+          <div style="position:absolute;bottom:28px;right:34px;font-size:14px;letter-spacing:4px;color:rgba(255,255,255,.6);text-transform:uppercase;">DEEP LEARNING • COMPUTER VISION</div>
+        </div>
+        <div style="padding:34px;">
+          <h4 style="font-size:24px;">Blood Group Detection Using Eye Images</h4>
+          <p>A non-invasive blood group classification system using ocular images. Built with hybrid multi-modal deep learning combining CNNs for feature extraction and fusion networks for final prediction.</p>
+          <br>
+          <p>• 80% classification accuracy across A, B, O groups</p>
+          <p>• Hybrid multi-modal deep learning pipeline</p>
+          <p>• Research accepted for IJISA 2025 publication</p>
+          <div class="tags" style="margin-top:20px"><span>Python</span><span>TensorFlow</span><span>CNN</span><span>OpenCV</span><span>NumPy</span></div>
+        </div>
+      </div>
+
+      <div class="card project-card" style="padding:0;overflow:hidden;border-radius:28px;">
+        <div style="background:linear-gradient(90deg,#35214f,#4a2d58);padding:34px;min-height:200px;position:relative;">
+          <div style="font-size:82px;font-weight:800;opacity:.12;line-height:1;">02</div>
+          <div style="position:absolute;top:24px;right:24px;padding:8px 18px;border-radius:30px;background:rgba(0,0,0,.25);font-size:14px;">⭐ Featured</div>
+          <div style="margin-top:18px;display:inline-block;padding:14px 20px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(0,0,0,.18);font-weight:700;">BiLSTM<br><span style="font-size:12px;font-weight:400;opacity:.8">ARCHITECTURE</span></div>
+          <div style="position:absolute;bottom:28px;right:34px;font-size:14px;letter-spacing:4px;color:rgba(255,255,255,.6);text-transform:uppercase;">SPEECH RECOGNITION • DEEP LEARNING</div>
+        </div>
+        <div style="padding:34px;">
+          <h4 style="font-size:24px;">Dynamic Temporal Trajectories for Speech Recognition</h4>
+          <p>Spoken digit recognition system for Indian languages (Telugu & Hindi) using MFCC feature extraction and Deep BiLSTM architecture to capture temporal dependencies effectively.</p>
+          <br>
+          <p>• MFCC-based audio feature engineering</p>
+          <p>• Deep BiLSTM for temporal modeling</p>
+          <p>• Multi-language Indian digit recognition</p>
+          <div class="tags" style="margin-top:20px"><span>Python</span><span>Librosa</span><span>Keras</span><span>BiLSTM</span><span>MFCC</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:28px;">
+      <div class="card project-card" style="padding:0;overflow:hidden;border-radius:28px;">
+        <div style="background:linear-gradient(90deg,#0f3658,#1b2f63);padding:34px;min-height:200px;position:relative;">
+          <div style="font-size:82px;font-weight:800;opacity:.12;line-height:1;">03</div>
+          <div style="margin-top:18px;display:inline-block;padding:14px 20px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(0,0,0,.18);font-weight:700;">0.81<br><span style="font-size:12px;font-weight:400;opacity:.8">R² SCORE</span></div>
+          <div style="position:absolute;bottom:28px;right:34px;font-size:14px;letter-spacing:4px;color:rgba(255,255,255,.6);text-transform:uppercase;">MACHINE LEARNING • REGRESSION</div>
+        </div>
+        <div style="padding:34px;">
+          <h4 style="font-size:24px;">Employee Burnout Prediction</h4>
+          <p>Predictive model for employee burnout levels using workplace and behavioural features. Trained a Decision Tree Regressor with hyper-parameter tuning and feature importance analysis.</p>
+          <br>
+          <p>• R² score of 0.81 on held-out test set</p>
+          <p>• Decision Tree Regressor with tuned depth</p>
+          <p>• Exploratory data analysis & feature engineering</p>
+          <div class="tags" style="margin-top:20px"><span>Python</span><span>scikit-learn</span><span>Pandas</span><span>Matplotlib</span></div>
+        </div>
+      </div>
+
+      <div class="card project-card" style="padding:0;overflow:hidden;border-radius:28px;">
+        <div style="background:linear-gradient(90deg,#0b4a3f,#18365f);padding:34px;min-height:200px;position:relative;">
+          <div style="font-size:82px;font-weight:800;opacity:.12;line-height:1;">04</div>
+          <div style="margin-top:18px;display:inline-block;padding:14px 20px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(0,0,0,.18);font-weight:700;">MERN<br><span style="font-size:12px;font-weight:400;opacity:.8">STACK</span></div>
+          <div style="position:absolute;bottom:28px;right:34px;font-size:14px;letter-spacing:4px;color:rgba(255,255,255,.6);text-transform:uppercase;">FULL STACK • WEB DEVELOPMENT</div>
+        </div>
+        <div style="padding:34px;">
+          <h4 style="font-size:24px;">Friendify — MERN Social Platform</h4>
+          <p>Full-stack social media platform with real-time interactions, content sharing, and responsive UI. Engineered for smooth engagement and scalable component architecture.</p>
+          <br>
+          <p>• Authentication & real-time feeds</p>
+          <p>• Responsive UI across devices</p>
+          <p>• REST API with MongoDB persistence</p>
+          <div class="tags" style="margin-top:20px"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="timeline">
+    <div class="section-tag">// 04 — EDUCATION</div>
+    <h2 class="section-title">The journey so far.</h2>
+
+    <div style="position:relative;max-width:1100px;margin:40px auto 0;padding:20px 0;">
+      <div style="position:absolute;left:50%;top:0;bottom:0;width:2px;background:rgba(123,97,255,.18);transform:translateX(-50%);"></div>
+
+      <div style="display:flex;justify-content:flex-start;position:relative;margin-bottom:60px;">
+        <div class="card" style="width:460px;min-height:220px;">
+          <div style="font-size:14px;color:#9fa3ff;margin-bottom:14px;">🎓 2022 — 2026</div>
+          <h4 style="font-size:22px;">Lakireddy Bali Reddy College of Engineering</h4>
+          <p>B.Tech in Artificial Intelligence and Data Science</p>
+          <div class="tags" style="margin-top:20px;">
+            <span>CGPA: 8.95</span>
+            <span>Mylavaram, Andhra Pradesh</span>
+          </div>
+        </div>
+        <div style="position:absolute;left:50%;top:30px;width:18px;height:18px;border-radius:50%;background:#7b61ff;transform:translateX(-50%);box-shadow:0 0 20px rgba(123,97,255,.6);"></div>
+      </div>
+
+      <div style="display:flex;justify-content:flex-end;position:relative;margin-bottom:60px;">
+        <div class="card" style="width:420px;min-height:200px;">
+          <div style="font-size:14px;color:#9fa3ff;margin-bottom:14px;">🎓 2020 — 2022</div>
+          <h4 style="font-size:22px;">Sri Chaitanya Jr College</h4>
+          <p>Intermediate (MPC)</p>
+          <div class="tags" style="margin-top:20px;">
+            <span>Percentage: 89.3%</span>
+            <span>Andhra Pradesh</span>
+          </div>
+        </div>
+        <div style="position:absolute;left:50%;top:30px;width:18px;height:18px;border-radius:50%;background:#7b61ff;transform:translateX(-50%);box-shadow:0 0 20px rgba(123,97,255,.6);"></div>
+      </div>
+
+      <div style="display:flex;justify-content:flex-start;position:relative;">
+        <div class="card" style="width:420px;min-height:200px;">
+          <div style="font-size:14px;color:#9fa3ff;margin-bottom:14px;">🎓 2019 — 2020</div>
+          <h4 style="font-size:22px;">St. John's Model High School</h4>
+          <p>SSC</p>
+          <div class="tags" style="margin-top:20px;">
+            <span>Percentage: 98.3%</span>
+            <span>Bantumilli, Andhra Pradesh</span>
+          </div>
+        </div>
+        <div style="position:absolute;left:50%;top:30px;width:18px;height:18px;border-radius:50%;background:#7b61ff;transform:translateX(-50%);box-shadow:0 0 20px rgba(123,97,255,.6);"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap;">
+      <div>
+        <div class="section-tag">// 05 — RESEARCH PUBLICATION</div>
+        <h2 class="section-title">Research that matters.</h2>
+      </div>
+
+      <div style="padding:12px 24px;border:1px solid rgba(255,255,255,.08);border-radius:30px;background:rgba(255,255,255,.02);font-size:16px;color:#d8d8d8;">
+        📘 Peer-reviewed • First Author
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:40px;padding:0;overflow:hidden;border-radius:30px;background:linear-gradient(90deg,rgba(44,44,84,.55),rgba(15,15,22,.95));box-shadow:0 0 60px rgba(123,97,255,.08);">
+      <div style="display:grid;grid-template-columns:320px 1fr;gap:40px;padding:50px;align-items:start;">
+
+        <div>
+          <div style="background:rgba(123,97,255,.08);border:1px solid rgba(123,97,255,.18);border-radius:24px;padding:28px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;">
+            <div>
+              <div style="width:58px;height:58px;border-radius:18px;background:rgba(123,97,255,.22);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;">📘</div>
+              <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;">Journal</div>
+              <div style="font-size:42px;font-weight:800;margin-top:8px;">IJISA</div>
+            </div>
+
+            <div>
+              <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;">Year</div>
+              <div style="font-size:42px;font-weight:800;">2025</div>
+            </div>
+          </div>
+
+          <div style="margin-top:22px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:22px;padding:24px;">
+            <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;margin-bottom:12px;">Status</div>
+            <div style="font-size:24px;font-weight:700;">✅ Accepted for Publication</div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:15px;letter-spacing:3px;color:#b8b8d8;margin-bottom:18px;">IJISA • 2025 • Peer-Reviewed Journal</div>
+
+          <h3 style="font-size:54px;line-height:1.2;font-weight:800;margin-bottom:22px;max-width:950px;">
+            Non-Invasive A, B and O Blood Group Identification from Ocular Images Using a Hybrid Multi-Modal Deep Learning Approach
+          </h3>
+
+          <p style="font-size:22px;color:#b6b6c8;margin-bottom:28px;">
+            International Journal of Intelligent Systems and Applications
+          </p>
+
+          <div style="background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:24px;padding:32px;margin-bottom:30px;">
+            <p style="font-size:22px;line-height:1.9;color:#c9c9d6;">
+              This research proposes a novel, non-invasive approach for blood group identification (A, B, O) using ocular images processed through a hybrid multi-modal deep learning pipeline. The work contributes towards accessible diagnostic alternatives in resource-constrained settings.
+            </p>
+          </div>
+
+          <div class="grid-4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;">
+            <div class="card" style="padding:24px;">
+              <div style="font-size:30px;margin-bottom:8px;">📈</div>
+              <div style="font-size:36px;font-weight:800;">80%</div>
+              <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;">ACCURACY</div>
+            </div>
+            <div class="card" style="padding:24px;">
+              <div style="font-size:30px;margin-bottom:8px;">🧠</div>
+              <div style="font-size:36px;font-weight:800;">Hybrid</div>
+              <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;">ARCHITECTURE</div>
+            </div>
+            <div class="card" style="padding:24px;">
+              <div style="font-size:30px;margin-bottom:8px;">🩸</div>
+              <div style="font-size:36px;font-weight:800;">A/B/O</div>
+              <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;">CLASSES</div>
+            </div>
+            <div class="card" style="padding:24px;">
+              <div style="font-size:30px;margin-bottom:8px;">🔬</div>
+              <div style="font-size:36px;font-weight:800;">Non-Invasive</div>
+              <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;">APPROACH</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-tag">// 06 — CERTIFICATIONS</div>
+    <h2 class="section-title">Credentials & growth.</h2>
+
+    <div class="grid-3" style="margin-top:40px;">
+      <div class="card" style="min-height:170px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:58px;height:58px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:26px;">☁️</div>
+        <div>
+          <h4 style="font-size:20px;">AWS Certified Cloud Practitioner</h4>
+          <p style="font-size:18px;">Amazon Web Services</p>
+          <p style="margin-top:14px;color:#57d49a;font-weight:600;">✳ Verified</p>
+        </div>
+      </div>
+
+      <div class="card" style="min-height:170px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:58px;height:58px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:26px;">⚙️</div>
+        <div>
+          <h4 style="font-size:20px;">Introduction to Internet of Things</h4>
+          <p style="font-size:18px;">NPTEL</p>
+          <p style="margin-top:14px;color:#57d49a;font-weight:600;">✳ Verified</p>
+        </div>
+      </div>
+
+      <div class="card" style="min-height:170px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:58px;height:58px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:26px;">📊</div>
+        <div>
+          <h4 style="font-size:20px;">Data Science Using Python</h4>
+          <p style="font-size:18px;">Online Certification</p>
+          <p style="margin-top:14px;color:#57d49a;font-weight:600;">✳ Verified</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-tag">// 07 — ACHIEVEMENTS</div>
+    <h2 class="section-title">Moments that shaped me.</h2>
+
+    <div class="grid-2" style="margin-top:40px;">
+      <div class="card" style="min-height:190px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">🎯</div>
+        <div>
+          <h4>Lakshya Event Participant</h4>
+          <p>Participated in the flagship Lakshya event conducted at LBRCE showcasing technical initiatives.</p>
+        </div>
+      </div>
+
+      <div class="card" style="min-height:190px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">💡</div>
+        <div>
+          <h4>Ideathon Contributor</h4>
+          <p>Showcased innovative solution-oriented ideas in the institutional Ideathon challenge.</p>
+        </div>
+      </div>
+
+      <div class="card" style="min-height:190px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">👥</div>
+        <div>
+          <h4>Prakruthi Club — Active Member</h4>
+          <p>Active contributing member of the Prakruthi Club at LBRCE, driving community initiatives.</p>
+        </div>
+      </div>
+
+      <div class="card" style="min-height:190px;display:flex;align-items:flex-start;gap:20px;">
+        <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">🏆</div>
+        <div>
+          <h4>Adobe India Hackathon Participant</h4>
+          <p>Active participant in the Adobe India Hackathon, collaborating on creative tech problem-solving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-tag">// 08 — CONTACT</div>
+    <h2 class="section-title" style="max-width:760px;line-height:1.1;">Let’s build something meaningful together.</h2>
+    <p class="section-sub" style="font-size:20px;max-width:850px;line-height:1.8;">
+      Open to internships, research collaborations, and full-time opportunities in AI/ML and Software Engineering. I usually respond within 24 hours.
+    </p>
+
+    <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:start;margin-top:40px;">
+
+      <div>
+        <div class="card" style="min-height:120px;display:flex;align-items:center;gap:22px;margin-bottom:20px;">
+          <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">✉</div>
+          <div>
+            <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;">Email</div>
+            <div style="font-size:28px;font-weight:600;">gayathrisatyanarayana9866@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="card" style="min-height:120px;display:flex;align-items:center;gap:22px;margin-bottom:20px;">
+          <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">☎</div>
+          <div>
+            <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;">Phone</div>
+            <div style="font-size:28px;font-weight:600;">+91 6301388438</div>
+          </div>
+        </div>
+
+        <div class="card" style="min-height:120px;display:flex;align-items:center;gap:22px;margin-bottom:20px;">
+          <div style="width:56px;height:56px;border-radius:18px;background:rgba(123,97,255,.12);display:flex;align-items:center;justify-content:center;font-size:24px;">📍</div>
+          <div>
+            <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;">Location</div>
+            <div style="font-size:28px;font-weight:600;">Andhra Pradesh, India</div>
+          </div>
+        </div>
+
+        <div class="card" style="padding:24px;">
+          <div style="font-size:12px;letter-spacing:3px;color:#9fa3ff;text-transform:uppercase;margin-bottom:18px;">Social</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <a href="https://www.linkedin.com/in/gayathri-gowrisetti-9822852ba/" target="_blank" style="padding:18px;border:1px solid rgba(255,255,255,.06);border-radius:18px;text-align:center;display:block;">in LinkedIn</a>
+            <a href="https://github.com/gayathri6628" target="_blank" style="padding:18px;border:1px solid rgba(255,255,255,.06);border-radius:18px;text-align:center;display:block;">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="padding:42px;min-height:620px;">
+
+  <form action="#" method="POST">
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px;">
+
+      <div>
+        <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;margin-bottom:10px;">
+          YOUR NAME *
+        </div>
+
+        <input 
+          type="text" 
+          name="name"
+          placeholder="Enter your name"
+          required
+          style="
+          width:100%;
+          padding:18px 20px;
+          border:1px solid rgba(255,255,255,.06);
+          border-radius:16px;
+          background:rgba(255,255,255,.02);
+          color:#fff;
+          outline:none;
+          font-size:16px;
+          ">
+      </div>
+
+      <div>
+        <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;margin-bottom:10px;">
+          EMAIL *
+        </div>
+
+        <input 
+          type="email" 
+          name="email"
+          placeholder="Enter your email"
+          required
+          style="
+          width:100%;
+          padding:18px 20px;
+          border:1px solid rgba(255,255,255,.06);
+          border-radius:16px;
+          background:rgba(255,255,255,.02);
+          color:#fff;
+          outline:none;
+          font-size:16px;
+          ">
+      </div>
+
+    </div>
+
+    <div style="margin-bottom:18px;">
+      <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;margin-bottom:10px;">
+        SUBJECT
+      </div>
+
+      <input 
+        type="text" 
+        name="subject"
+        placeholder="Enter subject"
+        style="
+        width:100%;
+        padding:18px 20px;
+        border:1px solid rgba(255,255,255,.06);
+        border-radius:16px;
+        background:rgba(255,255,255,.02);
+        color:#fff;
+        outline:none;
+        font-size:16px;
+        ">
+    </div>
+
+    <div>
+      <div style="font-size:12px;letter-spacing:2px;color:#9fa3ff;margin-bottom:10px;">
+        MESSAGE *
+      </div>
+
+      <textarea 
+        name="message"
+        placeholder="Tell me a bit about the role or project..."
+        required
+        style="
+        width:100%;
+        height:220px;
+        padding:18px 20px;
+        border:1px solid rgba(255,255,255,.06);
+        border-radius:16px;
+        background:rgba(255,255,255,.02);
+        color:#fff;
+        outline:none;
+        font-size:16px;
+        resize:none;
+        "></textarea>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px;">
+      <div style="color:#8c8c8c;">
+        Your message stays private.
+      </div>
+
+      <button 
+        type="submit"
+        class="talk-btn"
+        style="
+        padding:18px 34px;
+        border:none;
+        cursor:pointer;
+        color:white;
+        ">
+        Send Message ✈
+      </button>
+    </div>
+
+  </form>
+
+</div>  </section>
+
+  <footer style="padding:80px 0 50px;border-top:1px solid rgba(255,255,255,.06);margin-top:60px;">
+    <div style="display:grid;grid-template-columns:1.2fr .7fr .8fr;gap:40px;align-items:start;">
+      <div>
+        <div style="font-size:28px;fon
